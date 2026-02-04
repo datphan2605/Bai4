@@ -1,0 +1,37 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Ảnh sản phẩm nhỏ trong bảng */
+.product-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Header bảng có thể sắp xếp */
+.sortable {
+    cursor: pointer;
+    user-select: none;
+}
+.sortable:hover {
+    background-color: #495057 !important;
+}
+
+/* Dòng trong bảng */
+tbody tr {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+tbody tr:hover {
+    background-color: #e9ecef !important;
+    transform: scale(1.005);
+}
+
+/* Căn giữa nội dung ô bảng */
+td {
+    vertical-align: middle;
+}
